@@ -104,3 +104,8 @@ pub fn text_scene(
 - Decides: Pillar 4 (Text Layout & High-Performance UI) becomes real
 - Blocks: Any future product feature needing on-canvas text
 - Blocks: Snapdragon demo (text is needed for any real UI)
+
+## Specs
+
+- [specs/msdf-text-pipeline.md](specs/msdf-text-pipeline.md) — full requirements with WHEN/THEN/AND scenarios
+- [tasks.md](tasks.md) — 20 tasks across 6 phases, independently verifiable
