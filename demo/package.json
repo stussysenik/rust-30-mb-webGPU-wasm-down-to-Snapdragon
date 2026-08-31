@@ -1,0 +1,10 @@
+{
+  "name": "fission-ai-demo",
+  "version": "1.0.0",
+  "description": "Fission AI Sovereign Microkernel Engine - Live WebGPU Demo",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "deploy": "vercel --prod"
+  }
+}
